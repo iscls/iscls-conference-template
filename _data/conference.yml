@@ -124,21 +124,25 @@ deadline_timezone: AoE
 deadlines:
   - date: 2026-10-20
     text: Submission deadline
-    pass_due: False
+    pass_due: True
     strike_through: True
   - date: 2026-10-30
     text: Submission deadline (extended)
-    pass_due: False
+    pass_due: True
     strike_through: False
   - date: 2026-10-30
     text: Demo submission deadline
-    pass_due: False
-    strike_through: False
+    pass_due: True
+    strike_through: True
   - date: 2026-11-30
     text: Notification of acceptance
     pass_due: False
     strike_through: True
-  - date: 2026-12-10
+  - date: 2026-11-30
+    text: Demo submission deadline (extended)
+    pass_due: False
+    strike_through: False
+  - date: 2026-12-15
     text: Notification of acceptance (extended)
     pass_due: False
     strike_through: False
@@ -150,7 +154,7 @@ deadlines:
     text: Camera-ready due
     pass_due: False
     strike_through: True
-  - date: 2026-12-20
+  - date: 2026-12-29
     text: Camera-ready due (extended)
     pass_due: False
     strike_through: False
