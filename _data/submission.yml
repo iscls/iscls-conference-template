@@ -22,6 +22,14 @@ pagelimits:
 
 fontsize: 10
 
+pre_instruction: |
+  <div class="card bg-danger">
+  <div class="card-body bg-light">
+  <h6 class="text-info">Extended Demo Submissions</h6>
+
+  <b>Note</b>: New demo submissions should be made through the <strong class="text-danger"><a class="text-danger" href="https://forms.gle/NbJ1VJUAPhnAS93A8" target="_blank">Google Form: https://forms.gle/NbJ1VJUAPhnAS93A8</a></strong>.
+  </div></div>
+
 extra: |
   <h6 class="text-info">Compilation</h6>
 

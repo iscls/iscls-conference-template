@@ -9,7 +9,9 @@ published: true
 <div class="row">
     <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 my-2 text-justify conference-text">
 
-
+        {% if site.data.submission.pre_instruction %}
+        {{site.data.submission.pre_instruction}}
+        {% endif %}
         <h6 class="text-info">Instructions</h6>
 
         <p>
