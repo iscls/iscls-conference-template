@@ -35,35 +35,56 @@ slideshow:
     photographer_link: ""
     active: True
   - id: 1
-    image_path: ./assets/images/slideshow/0-deccan-college.png
-    description: Deccan College, Pune
-    photographer_name: ""
-    photographer_link: ""
+    image_path: ./assets/images/slideshow/1-sinhagad-monsoon.jpg
+    object_position: center 65%
+    description: "Kalyan Darwaza, Sinhagad Fort"
+    photographer_name: "Dmpendse"
+    photographer_link: "https://commons.wikimedia.org/wiki/File:Kalyan_Darawaja_on_Sinhgad_Fort.jpg"
+    license_name: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0"
   - id: 2
-    image_path: ./assets/images/slideshow/0-deccan-college.png
-    description: Deccan College, Pune
-    photographer_name: ""
-    photographer_link: ""
+    image_path: ./assets/images/slideshow/7-shaniwar-wada-gate.jpg
+    description: "Delhi Darwaza, Shaniwar Wada"
+    photographer_name: "Ashok Bagade"
+    photographer_link: "https://commons.wikimedia.org/wiki/File:Shaniwarwada_gate.JPG"
+    license_name: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
   - id: 3
-    image_path: ./assets/images/slideshow/0-deccan-college.png
-    description: Deccan College, Pune
-    photographer_name: ""
-    photographer_link: ""
+    image_path: ./assets/images/slideshow/2-shaniwar-wada-overview.jpg
+    description: "Courtyard, Shaniwar Wada"
+    photographer_name: "Sharvarism"
+    photographer_link: "https://commons.wikimedia.org/wiki/File:Ruins_of_Shaniwar_Wada.jpg"
+    license_name: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
   - id: 4
-    image_path: ./assets/images/slideshow/0-deccan-college.png
-    description: Deccan College, Pune
-    photographer_name: ""
-    photographer_link: ""
+    image_path: ./assets/images/slideshow/3-aga-khan-palace.jpg
+    description: "Aga Khan Palace, Pune"
+    photographer_name: "Kasim sahikh"
+    photographer_link: "https://commons.wikimedia.org/wiki/File:Punes_Aga_khan_palace_01.jpg"
+    license_name: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
   - id: 5
-    image_path: ./assets/images/slideshow/0-deccan-college.png
-    description: Deccan College, Pune
-    photographer_name: ""
-    photographer_link: ""
+    image_path: ./assets/images/slideshow/4-pataleshwar.jpg
+    description: "Pataleshwar Cave Temple, Pune"
+    photographer_name: "Bikashrd"
+    photographer_link: "https://commons.wikimedia.org/wiki/File:Front_Approach_of_Pataleshwar_Cave_Temple,_Pune.jpg"
+    license_name: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
   - id: 6
-    image_path: ./assets/images/slideshow/0-deccan-college.png
-    description: Deccan College, Pune
-    photographer_name: ""
-    photographer_link: ""
+    image_path: ./assets/images/slideshow/6-khadakwasla.jpg
+    description: "Khadakwasla Reservoir, near Pune"
+    photographer_name: "Raman Patel"
+    photographer_link: "https://commons.wikimedia.org/wiki/File:Khadakwasla_Reservoir,_Pune_-_panoramio_(1).jpg"
+    license_name: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0"
+  - id: 7
+    image_path: ./assets/images/slideshow/parvati-devdeveshwar-temple.jpg
+    object_position: center top
+    description: "Devdeveshwar Temple, Parvati Hill"
+    photographer_name: "Sharvarism"
+    photographer_link: "https://commons.wikimedia.org/wiki/File:Colourful_Gopuram_of_Devdeveshwar_Temple.jpg"
+    license_name: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 navbar:
   - id: 0
     label: Home
