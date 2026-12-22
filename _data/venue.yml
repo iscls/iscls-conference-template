@@ -1,7 +1,8 @@
 address: |
-  Deccan College,
-  Pune, Maharashtra,
+  Deccan College Post-Graduate and Research Institute (Deemed to be University),
+  Yerawada, Pune, Maharashtra,
   India
+map_url: https://maps.app.goo.gl/xxQ1w3sAgWWt7nbx5
 
 map: |
   <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3782.5450715596744!2d73.8732786!3d18.5494492!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c0e93af86035%3A0x6df5f13cbd4a28de!2sDeccan%20College%20Post%20Graduate%20and%20Research%20Institute!5e0!3m2!1sen!2sin!4v1787843184260!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
@@ -10,7 +11,9 @@ map: |
 
 
 directions:
-  description: "Pune is well connected to major Indian cities by air, rail, and road. The nearest airport is Pune International Airport (PNQ). Pune Junction is the city's principal railway station and has regular connections to Mumbai, Delhi, and other major cities. Deccan College Post-Graduate and Research Institute is located in Yerawada and is easily accessible by taxi, auto-rickshaw, and local public transport."
+  description: "Pune is well connected to major Indian cities by air, rail, and road. Deccan College Post-Graduate and Research Institute is located in Yerawada and is easily accessible by taxi, auto-rickshaw, and local public transport."
+  airways: "The nearest airport is Pune International Airport (PNQ), which has regular flights connecting Pune to major Indian cities. From the airport, Deccan College can be reached conveniently by taxi or auto-rickshaw."
+  railways: "Pune Junction is the city's principal railway station, with regular train connections to Mumbai, Delhi, and other major cities across India. Local taxis, auto-rickshaws, and public buses are readily available outside the station to reach the campus."
   roadways: "Pune is approximately 150 km from Mumbai by road. The most convenient route from Mumbai is via the Mumbai-Pune Expressway. Regular intercity buses also connect Pune with Mumbai and other major cities in Maharashtra and neighbouring states. From Pune's major bus terminals, Deccan College can be reached conveniently by local transport."
 
 # directions:

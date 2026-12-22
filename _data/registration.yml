@@ -1,32 +1,33 @@
-# about: "Registrations for 8th ISCLS are now open. You may register using the following link."
-# url: "https://docs.google.com/forms/d/e/1FAIpQLSd8PcnR1-yG_X3x3eTGzn3IkPQPpme8eKMGuR-dvxojRw-KIg/viewform"
-description: 
-  <p>
-    Registrations are closed! <br>
-    Offline Registration will be available at the venue. <br>
-  <strong>Note:</strong> Accommodation is subject to availability
-  </p>
-  # <h5 class="text-info">Registration</h5>
-
-  
-  # <p class="font-weight-bold">
-  #   If paying with an Indian debit or credit card please note
-  #   <a href="https://en.wikipedia.org/wiki/3-D_Secure">3-D Secure</a> (3DS)
-  #   is mandatory for payments online in India and please ensure your card is
-  #   enabled for international payments, kindly request your bank to enable it
-  #   if it is not. In case you face difficulty with payments please write to
-  #   <a href="mailto:iscls@sri.auroville.org">iscls@sri.auroville.org</a> for
-  #   alternatives.
-  # </p>
-
-  # <div id="donorboxEmbed"></div>
-  # <script type='text/javascript' src='https://donorbox.org/embed_event_widget.js'></script>
-  # <script type='text/javascript'>
-  #   DonorboxEventWidget.embed({
-  #     container: 'donorboxEmbed',
-  #     embedFormSlug: 'https://donorbox.org/embed_event/535583'
-  #   });
-  # </script>
-
-  # <br>
-  # Check the <a class="font-weight-bold" href="./venue.html">Venue</a> tab for details about accommodation.
+about: Registrations for the 9th International Sanskrit Computational Linguistics Symposium (ISCLS 2027) are now open.
+url: https://forms.gle/zhp1FYUyKK7myUec9
+fees:
+  - category: Regular Participant
+    amount: ₹2,500
+    eligibility: Indian delegates / academicians and researchers
+  - category: Student Participant
+    amount: ₹1,500
+    eligibility: With valid institutional ID card
+  - category: Foreign Delegate (Non-SAARC)
+    amount: US $100
+    eligibility: International participants
+includes: Registration fee includes lunch and mid-session tea.
+deadline: 2027-01-08
+late_deadline: 2027-01-10
+late_fee: ₹500
+bank:
+  - label: Account Name / Beneficiary
+    value: Deccan College Conference
+  - label: Account Number
+    value: "5790659704"
+  - label: Bank Name
+    value: Central Bank of India
+  - label: IFSC code
+    value: CBIN0280664
+  - label: Branch
+    value: Yerwada Branch, Pune, Maharashtra
+  - label: Account Type
+    value: Savings Account
+payment_note: Please keep a screenshot or receipt of your payment transaction and upload it in the registration form.
+accommodation:
+  description: Accommodation is not included in the registration fee, and participants are required to make their own arrangements. Limited non-AC shared accommodation on the Deccan College campus may be provided at ₹800 per person per day, subject to availability. Allotment will be made on a first-come, first-served basis.
+  email: guest@dcpune.ac.in

@@ -25,6 +25,7 @@ show_about_logo: true
 show_title: false
 
 # proceedings_path: ./assets/files/proceedings/2024.iscls.full.pdf
+brochure_path: ./assets/files/iscls2027-brochure.pdf
 
 slideshow:
   - id: 0
@@ -86,12 +87,8 @@ navbar:
       visible: True
   - id: 3
     label: Submission
+    path: /submission.html
     visible: True
-    children:
-    - id: 1
-      label: Submission
-      path: /submission.html
-      visible: True
   - id: 7
     label: Accepted
     visible: True
@@ -113,13 +110,13 @@ navbar:
     path: /program.html
     visible: False
   - id: 5
+    label: Registration
+    path: /registration.html
+    visible: True
+  - id: 6
     label: Venue
     path: /venue.html
     visible: True
-  - id: 6
-    label: Registration
-    path: /registration.html
-    visible: False
 deadline_timezone: AoE
 deadlines:
   - date: 2026-10-20
@@ -156,6 +153,14 @@ deadlines:
     strike_through: True
   - date: 2026-12-29
     text: Camera-ready due (extended)
+    pass_due: False
+    strike_through: False
+  - date: 2027-01-08
+    text: Early-bird registration deadline
+    pass_due: False
+    strike_through: False
+  - date: 2027-01-10
+    text: Final registration deadline
     pass_due: False
     strike_through: False
   # - date: 2024-01-08
