@@ -165,3 +165,53 @@ body {
 .inner-nav .nav-link {
     color: var(--dark);
 }
+
+.submission-card {
+    text-align: left;
+    box-shadow: none;
+}
+
+.submission-title {
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.submission-id {
+    display: block;
+    font-size: 0.8rem;
+    margin-bottom: 0.25rem;
+}
+
+.author-list {
+    list-style: none;
+    padding: 0;
+    margin: 0.75rem 0 0;
+}
+
+.author-details {
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.author-details:last-child {
+    margin-bottom: 0;
+}
+
+.author-name {
+    display: block;
+    color: #343a40;
+    font-weight: 600;
+}
+
+.author-affiliation {
+    display: block;
+    font-size: 0.85rem;
+}
+
+.author-email {
+    display: block;
+    font-size: 0.8rem;
+}

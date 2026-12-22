@@ -1,0 +1,13 @@
+<ul class="author-list">
+    {% for author in include.authors %}
+    <li class="author-details">
+        <span class="author-name">{{ author.name | escape }}</span>
+        {% if author.affiliation and author.affiliation != empty %}
+        <span class="author-affiliation">{{ author.affiliation | escape }}</span>
+        {% endif %}
+        {% if author.email and author.email != empty %}
+        <span class="author-email text-info">{{ author.email | escape | replace: "@", " <span class='text-muted'>at</span> " | replace: ".", " <span class='text-muted'>dot</span> " }}</span>
+        {% endif %}
+    </li>
+    {% endfor %}
+</ul>

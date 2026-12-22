@@ -2,7 +2,7 @@
 title: Presented Demos
 layout: page
 slide_id: 5
-published: true
+published: false
 ---
 
 
@@ -10,22 +10,13 @@ published: true
     <div class="col text-muted conference-text text-justify">
         <h5 class="text-info mt-1 mb-3">Presented Demos</h5>
         {% for demo in site.data.demos %}
-        <div class="card">
-            <div class="card-body pb-1">
-                <strong>{{demo.title}}</strong>
+        <div class="card submission-card">
+            <div class="card-body">
                 {% if demo.url %}
-                <a href="{{ demo.url | escape }}" target="_blank" rel="noopener noreferrer" class="badge badge-pill badge-info float-right ml-2"><i class="fa fa-link mr-1" aria-hidden="true"></i>demo</a>
+                <a href="{{ demo.url | escape }}" target="_blank" rel="noopener noreferrer" class="badge badge-info float-right ml-2"><i class="fa fa-link mr-1" aria-hidden="true"></i>demo</a>
                 {% endif %}
-                <br>
-                <ul>
-                    {% for author in demo.authors %}
-                    <li>
-                        <span title="{{author.name}} ({{author.affiliation}})">{{author.name}}</span>
-                        (<span class="text-info">{{author.email | replace: "@", " <span class='text-muted'>at</span> " | replace: ".", " <span class='text-muted'>dot</span> "}}</span>)
-                        <!-- {% unless forloop.last %}<br>{% endunless %} -->
-                    </li>
-                    {% endfor %}
-                </ul>
+                <h2 class="submission-title">{{ demo.title | escape }}</h2>
+                {% include author-list.html authors=demo.authors %}
             </div>
         </div>
         {% endfor %}
