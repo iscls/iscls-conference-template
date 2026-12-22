@@ -1,119 +1,112 @@
--
-  id: 9
-  title: "Detecting Cross-Cultural Philosophical Convergence with Multilingual Embeddings: A Computational Philological Comparison Framework of Greek and Sanskrit Classical Texts"
-  authors: 
-  - name: Harshit Mishra
-    affiliation: Independent Researcher
-    email: 17harshitm@gmail.com
--
-  id: 14
-  title: "siva.sh: An All-in-one Platform to Study Sanskrit Literature"
-  authors: 
-  - name: Ronit Kumar
-    affiliation: SivaShakti FutureTech Private Limited
-    email: ronit@siva.sh
--
-  id: 17
-  title: "Computational Detection and Evaluation of Varṇacitra-s"
-  authors: 
-  - name: Dilip H R
-    affiliation: IIT Hyderabad
-    email: ht25resch01001@iith.ac.in
-  - name: Ramakrishna Upadrasta
-    affiliation: IIT Hyderabad
-    email: ramakrishna@cse.iith.ac.in
--
-  id: 18
-  title: "Mapping Spoken Sanskrit to Relational Queries: A Kāraka-Based Compiler for Database Interaction"
-  authors: 
-  - name: Sriram Durbha
-    affiliation: Independent Researcher
-    email: sriram.durbha@gmail.com
--
-  id: 19
-  title: "Preserving What Is Written, Not What Is Expected: The Proof-Reader Effect of LLMs in Sanskrit OCR"
+- id: 7
+  title: "An Acoustic Characterisation of Sthāna in Sanskrit Vowels and Sparśa Consonants"
+  status: Poster
   authors:
-  - name: Rhythm Jain
-    affiliation: Dharohar
-    email: rhythm.jain@dharohar.org
-  - name: Ketan Bhatt
-    affiliation: Dharohar
-    email: ketan.bhatt@dharohar.org
-  - name: Anjali Choudhary
-    affiliation: Dharohar
-    email: anjali.choudhary@dharohar.org
--
-  id: 20
-  title: "Graphical Representation of \textit{Tripādī} Rules using Directed Acyclic Graphs and a Topological Sorting Algorithm"
-  authors: 
-  - name: Anita Shroff
-    affiliation: Independent Researcher
-    email: shroff.anita@gmail.com
--
-  id: 23
-  title: "Formalising Samāsa Semantics in the Bhagavadgītā for Computational Processing: A Universal Semantic Representation Approach"
+  - name: "Sunder Chakravarty"
+    email: "sunder.chakravarty@jainuniversity.ac.in"
+    affiliation: "Centre for Ancient History and Culture, Jain University"
+- id: 9
+  title: "From Folio to Edition: Next-Generation Methodologies for the Study of Nepalese Manuscripts"
+  status: Poster
   authors:
-  - name: Sudarshan Gautam
-    affiliation: Indian Institute of Technology BHU Varanasi
-    email: sudarshangautam.rs.hss22@itbhu.ac.in
-  - name: Sukhada Sukhada
-    affiliation: Indian Institute of Technology BHU Varanasi
-    email: sukhada.hss@itbhu.ac.in
--
-  id: 28
-  title: "Formalising Śabdavyāpāra Triad as a Computational Ontology in A Neuro Symbolic AI for Computational Interpretation of Layered Meanings in Literary Analysis"
+  - name: "Alexander O'Neill"
+    email: "oneill@musashino-u.ac.jp"
+    affiliation: "Musashino University"
+  - name: "Alessandro Giudice"
+    email: "alessandro.giudice@lmu.de"
+    affiliation: "Ludwig-Maximilians-Universität München"
+- id: 14
+  title: "Fewer Words, Not Fewer Tokens: Measuring the Sanskrit Tokenization Penalty per Proposition"
+  status: Poster
   authors:
-  - name: Sripathi Sripada
-    affiliation: IIT KGP
-    email: sripada.sripathi@gmail.com
-  - name: Jayashree Gajjam
-    affiliation: IIT KGP
-    email: jayashree@iks.iitkgp.ac.in
--
-  id: 30
-  title: "Multilingual Generation from Universal Semantic Representation of Sanskrit Text"
+  - name: "Devansh Sharma"
+    email: "sharmadevansh436@gmail.com"
+    affiliation: "Independent Researcher"
+- id: 28
+  title: "Beyond Lexical Cues: A Leakage-Aware Evaluation of Machine Learning for Sanskrit Śāstric Text"
+  status: Poster
   authors:
-  - name: Soma Paul
-    affiliation: IIIT Hyderabad
-    email: soma@iiit.ac.in
-  - name: Pratibha Rani
-    affiliation: IIIT Hyderabad
-    email: ranipratibha@gmail.com
-  - name: Sukhada Sukhada
-    affiliation: IIT BHU, Varanasi
-    email: sukhada.hss@iitbhu.ac.in
-  - name: Swetha Poppoppu
-    affiliation: IIIT Hyderabad
-    email: swethapoppoppu@gmail.com
--
-  id: 40
-  title: "Automated Paraphrase Generation for Sanskrit Compounds using Morphological Analysis and Rule-Based Templates"
-  authors: 
-  - name: "Amritha Pradeep"
-    affiliation: Manipal Academy of Higher Education (MAHE)
-    email:
-  - name: "Soorya A P"
-    affiliation: Manipal Academy of Higher Education (MAHE)
-    email:
-  - name: Pavankumar Satuluri
-    affiliation: Indian Institute of Technology, Roorkee
-    email: pavankumarsatuluri@gmail.com
-  - name: Arjuna SR
-    affiliation: Manipal Academy of Higher Education (MAHE)
-    email: arjuna.sr@manipal.edu
--
-  id: 41
-  title: "START from an Annotator’s Viewpoint"
-  authors: 
-  - name: "Soorya A P"
-    affiliation: Manipal Academy of Higher Education (MAHE)
-    email:
-  - name: Samruddhi Badavane
-    affiliation: Manipal Academy of Higher Education (MAHE)
-    email:
-  - name: Deep Popaliya
-    affiliation: Manipal Academy of Higher Education (MAHE)
-    email:
-  - name: Arjuna SR
-    affiliation: Manipal Academy of Higher Education (MAHE)
-    email: arjuna.sr@manipal.edu
+  - name: "S V B K V GUPTA"
+    email: "svbkvgupta@av.amrita.edu"
+    affiliation: "Amrita Vishwa Vidyapeetham"
+- id: 29
+  title: "A Joint Transformer-CRF Framework for Morphological Tagging and Dependency Parsing in Sanskrit"
+  status: Poster
+  authors:
+  - name: "Sangeetha Jamal"
+    email: "sangeethaj@rajagiritech.edu.in"
+    affiliation: "Rajagiri School of Engineering and Technology"
+  - name: "Sneha Nair"
+    email: "m240308@rajagiri.edu.in"
+    affiliation: "Rajagiri School of Engineering and Technology"
+  - name: "Premjith B"
+    email: "b_premji@cb.amrita.edu"
+    affiliation: "Amrita School of Artificial Intelligence, Coimbatore"
+- id: 42
+  title: "Intelligent Knowledge Representation for Sanskrit Manuscripts: A Digital Framework for Multilingual Search and Rāmāyaṇa Textual Comparison"
+  status: Poster
+  authors:
+  - name: "Shashank Tiwari"
+    email: "tiwarishashank1104@gmail.com"
+    affiliation: "Jawaharlal Nehru University"
+  - name: "Girish Nath Jha"
+    email: "girishjha@jnu.ac.in"
+    affiliation: "Jawaharlal Nehru University"
+- id: 43
+  title: "Ṛgvedic Accent Prediction using Syntactic Information"
+  status: Poster
+  authors:
+  - name: "Anustup Bhattacharyya"
+    email: "a.b.maihar@gmail.com"
+    affiliation: "Indian Institute of Technology Bombay"
+  - name: "Akshay Gaikwad"
+    email: "akshai@iitb.ac.in"
+    affiliation: "Indian Institute of Technology Bombay"
+  - name: "Rushikesh Joshi"
+    email: "rkj@iitb.ac.in"
+    affiliation: "Indian Institute of Technology Bombay"
+  - name: "Malhar Kulkarni"
+    email: "malharku@iitb.ac.in"
+    affiliation: "Indian Institute of Technology Bombay"
+- id: 47
+  title: "Computational Detection, Classification and Visualization of Gaticitra-s"
+  status: Poster
+  authors:
+  - name: "Dilip H R"
+    email: "ht25resch01001@iith.ac.in"
+    affiliation: "Indian Institute of Technology Hyderabad"
+  - name: "Ramakrishna Upadrasta"
+    email: "ramakrishna@cse.iith.ac.in"
+    affiliation: "Indian Institute of Technology Hyderabad"
+- id: 52
+  title: "A Study of Lexical-Level Tokenization for Indic Languages: Achieving Sub-Unity Fertility Using a Syllable-Based Multi-Word Acharya Tokenizer"
+  status: Poster
+  authors:
+  - name: "Pranit Singh"
+    email: "pranitsingh223@gmail.com"
+    affiliation: "Bennett University"
+  - name: "K Gopinath"
+    email: "gopinath.k@rishihood.edu.in"
+    affiliation: "Rishihood University"
+- id: 54
+  title: "From Nirukta to a Digital Knowledge System: A Six-Layer Corpus Model for Understanding Vedic Vocabulary through Etymology, Grammar, and Commentary"
+  status: Poster
+  authors:
+  - name: "P Sanjeev"
+    email: "psanjeev@sanskrit.ac.in"
+    affiliation: "Central Sanskrit University"
+  - name: "Sriram Krishnan"
+    email: "sriramk8@gmail.com"
+    affiliation: "Central Sanskrit University"
+  - name: "Samruddhi Ranade"
+    email: "samruddhi.ranade@dcpune.ac.in"
+    affiliation: "IKS-EDS of Central Sanskrit University at Deccan College"
+  - name: "Madhavi Bhoite"
+    email: "madhavi.bhoite@dcpune.ac.in"
+    affiliation: "IKS-EDS of Central Sanskrit University at Deccan College"
+  - name: "Angad PS"
+    email: "angad.ps@dcpune.ac.in"
+    affiliation: "Central Sanskrit University"
+  - name: "Pankaj Sharma"
+    email: "pankaj.sharma@dcpune.ac.in"
+    affiliation: "Central Sanskrit University"

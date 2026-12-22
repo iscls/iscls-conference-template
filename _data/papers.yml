@@ -99,23 +99,6 @@
 #     affiliation: The Sanskrit Library
 #   url: "./assets/files/proceedings/2024.iscls.10.pdf"
 
-- id: 7
-  title: "An Acoustic Characterisation of Sthāna in Sanskrit Vowels and Sparśa Consonants"
-  status: Poster
-  authors:
-  - name: "Sunder Chakravarty"
-    email: "sunder.chakravarty@jainuniversity.ac.in"
-    affiliation: "Centre for Ancient History and Culture, Jain University"
-- id: 9
-  title: "From Folio to Edition: Next-Generation Methodologies for the Study of Nepalese Manuscripts"
-  status: Poster
-  authors:
-  - name: "Alexander O'Neill"
-    email: "oneill@musashino-u.ac.jp"
-    affiliation: "Musashino University"
-  - name: "Alessandro Giudice"
-    email: "alessandro.giudice@lmu.de"
-    affiliation: "Ludwig-Maximilians-Universität München"
 - id: 12
   title: "Novelty-Stratified Evaluation of Sanskrit Compound Classification across Two Typologies"
   status: Oral
@@ -136,13 +119,6 @@
   - name: "Ikki Ohmukai"
     email: "i2k@l.u-tokyo.ac.jp"
     affiliation: "The University of Tokyo"
-- id: 14
-  title: "Fewer Words, Not Fewer Tokens: Measuring the Sanskrit Tokenization Penalty per Proposition"
-  status: Poster
-  authors:
-  - name: "Devansh Sharma"
-    email: "sharmadevansh436@gmail.com"
-    affiliation: "Independent Researcher"
 - id: 16
   title: "Sāgarasaṅgama: Fathoming the Sanskrit E-Text Oceans"
   status: Oral
@@ -176,26 +152,6 @@
   - name: "Oliver Hellwig"
     email: "oliver.hellwig@uzh.ch"
     affiliation: "University of Zurich"
-- id: 28
-  title: "Beyond Lexical Cues: A Leakage-Aware Evaluation of Machine Learning for Sanskrit Śāstric Text"
-  status: Poster
-  authors:
-  - name: "S V B K V GUPTA"
-    email: "svbkvgupta@av.amrita.edu"
-    affiliation: "Amrita Vishwa Vidyapeetham"
-- id: 29
-  title: "A Joint Transformer-CRF Framework for Morphological Tagging and Dependency Parsing in Sanskrit"
-  status: Poster
-  authors:
-  - name: "Sangeetha Jamal"
-    email: "sangeethaj@rajagiritech.edu.in"
-    affiliation: "Rajagiri School of Engineering and Technology"
-  - name: "Sneha Nair"
-    email: "m240308@rajagiri.edu.in"
-    affiliation: "Rajagiri School of Engineering and Technology"
-  - name: "Premjith B"
-    email: "b_premji@cb.amrita.edu"
-    affiliation: "Amrita School of Artificial Intelligence, Coimbatore"
 - id: 30
   title: "What Word Frequencies Reveal: Analysis of the Vālmīki Rāmāyaṇa with Computational Linguistic Techniques"
   status: Oral
@@ -242,42 +198,6 @@
   - name: "Malhar Kulkarni"
     email: "malhar@iitb.ac.in"
     affiliation: "Indian Institute of Technology Bombay"
-- id: 42
-  title: "Intelligent Knowledge Representation for Sanskrit Manuscripts: A Digital Framework for Multilingual Search and Rāmāyaṇa Textual Comparison"
-  status: Poster
-  authors:
-  - name: "Shashank Tiwari"
-    email: "tiwarishashank1104@gmail.com"
-    affiliation: "Jawaharlal Nehru University"
-  - name: "Girish Nath Jha"
-    email: "girishjha@jnu.ac.in"
-    affiliation: "Jawaharlal Nehru University"
-- id: 43
-  title: "Ṛgvedic Accent Prediction using Syntactic Information"
-  status: Poster
-  authors:
-  - name: "Anustup Bhattacharyya"
-    email: "a.b.maihar@gmail.com"
-    affiliation: "Indian Institute of Technology Bombay"
-  - name: "Akshay Gaikwad"
-    email: "akshai@iitb.ac.in"
-    affiliation: "Indian Institute of Technology Bombay"
-  - name: "Rushikesh Joshi"
-    email: "rkj@iitb.ac.in"
-    affiliation: "Indian Institute of Technology Bombay"
-  - name: "Malhar Kulkarni"
-    email: "malharku@iitb.ac.in"
-    affiliation: "Indian Institute of Technology Bombay"
-- id: 47
-  title: "Computational Detection, Classification and Visualization of Gaticitra-s"
-  status: Poster
-  authors:
-  - name: "Dilip H R"
-    email: "ht25resch01001@iith.ac.in"
-    affiliation: "Indian Institute of Technology Hyderabad"
-  - name: "Ramakrishna Upadrasta"
-    email: "ramakrishna@cse.iith.ac.in"
-    affiliation: "Indian Institute of Technology Hyderabad"
 - id: 48
   title: "Computational Classification of Tantrayuktis in Tarkasaṅgraha Using Character-Level Features and Their Limits Across Texts"
   status: Oral
@@ -298,38 +218,6 @@
   - name: "Arnab Bhattacharya"
     email: "arnabb@cse.iitk.ac.in"
     affiliation: "Indian Institute of Technology Kanpur"
-- id: 52
-  title: "A Study of Lexical-Level Tokenization for Indic Languages: Achieving Sub-Unity Fertility Using a Syllable-Based Multi-Word Acharya Tokenizer"
-  status: Poster
-  authors:
-  - name: "Pranit Singh"
-    email: "pranitsingh223@gmail.com"
-    affiliation: "Bennett University"
-  - name: "K Gopinath"
-    email: "gopinath.k@rishihood.edu.in"
-    affiliation: "Rishihood University"
-- id: 54
-  title: "From Nirukta to a Digital Knowledge System: A Six-Layer Corpus Model for Understanding Vedic Vocabulary through Etymology, Grammar, and Commentary"
-  status: Poster
-  authors:
-  - name: "P Sanjeev"
-    email: "psanjeev@sanskrit.ac.in"
-    affiliation: "Central Sanskrit University"
-  - name: "Sriram Krishnan"
-    email: "sriramk8@gmail.com"
-    affiliation: "Central Sanskrit University"
-  - name: "Samruddhi Ranade"
-    email: "samruddhi.ranade@dcpune.ac.in"
-    affiliation: "IKS-EDS of Central Sanskrit University at Deccan College"
-  - name: "Madhavi Bhoite"
-    email: "madhavi.bhoite@dcpune.ac.in"
-    affiliation: "IKS-EDS of Central Sanskrit University at Deccan College"
-  - name: "Angad PS"
-    email: "angad.ps@dcpune.ac.in"
-    affiliation: "Central Sanskrit University"
-  - name: "Pankaj Sharma"
-    email: "pankaj.sharma@dcpune.ac.in"
-    affiliation: "Central Sanskrit University"
 - id: 55
   title: "Upamitam: A benchmark dataset for Computational analysis of Upamā alaṅkāra in Sanskrit."
   status: Oral
