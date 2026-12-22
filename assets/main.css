@@ -98,6 +98,16 @@ body {
     color: inherit;
 }
 
+.news-card .card-block a {
+    color: #007bff;
+}
+
+.news-card .card-block a:hover,
+.news-card .card-block a:focus {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
 .nav {
     border-radius: 5px;
 }
