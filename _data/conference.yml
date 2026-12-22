@@ -107,7 +107,7 @@ navbar:
     - id: 3
       label: Demos
       path: /demos.html
-      visible: True
+      visible: False
   - id: 4
     label: Program
     path: /program.html
