@@ -13,6 +13,9 @@ published: true
         <div class="card">
             <div class="card-body pb-1">
                 <strong>{{demo.title}}</strong>
+                {% if demo.url %}
+                <a href="{{ demo.url | escape }}" target="_blank" rel="noopener noreferrer" class="badge badge-pill badge-info float-right ml-2"><i class="fa fa-link mr-1" aria-hidden="true"></i>demo</a>
+                {% endif %}
                 <br>
                 <ul>
                     {% for author in demo.authors %}

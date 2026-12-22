@@ -10,13 +10,15 @@ published: true
     <div class="col text-muted conference-text text-justify">
         <h5 class="text-info mt-1 mb-3">Posters</h5>
         Guidelines for the poster is available <a href="./guidelines.html">here</a>
-        {% for demo in site.data.posters %}
+        {% for poster in site.data.posters %}
         <div class="card">
             <div class="card-body pb-1">
-                <strong>{{demo.title}}</strong>
+                <!-- <strong>Paper ID: {{poster.id}}</strong>
+                <br> -->
+                <strong>{{poster.title}}</strong>
                 <br>
                 <ul>
-                    {% for author in demo.authors %}
+                    {% for author in poster.authors %}
                     <li>
                         <span title="{{author.name}} ({{author.affiliation}})">{{author.name}}</span>
                         (<span class="text-info">{{author.email | replace: "@", " <span class='text-muted'>at</span> " | replace: ".", " <span class='text-muted'>dot</span> "}}</span>)
