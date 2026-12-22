@@ -42,7 +42,7 @@ published: true
                 Additional late fee: <strong>{{ registration.late_fee | escape }}</strong>
             </p>
         </div>
-        <p><a class="btn btn-info" href="{{ registration.url | escape }}" target="_blank" rel="noopener noreferrer">Register online <i class="fa fa-external-link ml-1" aria-hidden="true"></i></a></p>
+        <p><a class="btn btn-info" href="{{ registration.url | escape }}" target="_blank" rel="noopener noreferrer">Register for {{ site.data.conference.short_title | escape }} <i class="fa fa-external-link ml-1" aria-hidden="true"></i></a></p>
         <p><a href="{{ site.data.conference.brochure_path | escape }}" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-pdf-o mr-1" aria-hidden="true"></i>Download the ISCLS 2027 brochure (PDF)</a></p>
 
         <h6 class="mt-4">Official Bank Account Details</h6>
