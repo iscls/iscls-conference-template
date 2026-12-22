@@ -51,27 +51,27 @@
             <div id="conference-carousel" class="carousel slide" data-ride="carousel">
 
                 <div class="carousel-inner" role="listbox">
+                    {% assign starting_slide = site.data.conference.slideshow | where: "id", page.slide_id | first %}
+                    {% assign starting_slide = starting_slide | default: site.data.conference.slideshow.first %}
                     {% for slide in site.data.conference.slideshow %}
-                    {% if page.slide_id and page.slide_id  == slide.id %}
+                    {% if starting_slide.id == slide.id %}
                     {% assign active = "active" %}
                     {% else %}
                     {% assign active = "" %}
                     {% endif %}
                     <div class="carousel-item {{active}}">
-                        <img class="img-fluid" src="{{ slide.image_path }}" alt="{{ slide.description }}">
+                        <img class="img-fluid" src="{{ slide.image_path }}" alt="{{ slide.description | escape }}" {% if slide.object_position %}style="object-position: {{ slide.object_position | escape }};"{% endif %} {% unless slide.id == starting_slide.id %}loading="lazy"{% endunless %}>
                         <div class="carousel-caption">
                             <p class="align-bottom text-white">
                                 <span class="px-3 py-1 rounded">
                                 {{slide.description}}
-                                {% if slide.photographer.name %}
-                                by <a href="{{slide.photographer_link}}">{{slide.photographer_name}}</a>
-                                {% endif %}
                                 </span>
                             </p>
                         </div>
                     </div>
                     {% endfor %}
                 </div>
+                <p class="slideshow-credits"><a class="photo-credits-link" href="./photo-credits.html">Photo Credits</a></p>
             </div>
         </div>
     </div>
