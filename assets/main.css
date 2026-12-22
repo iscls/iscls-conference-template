@@ -166,6 +166,16 @@ body {
     color: var(--dark);
 }
 
+.venue-map iframe {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+}
+
+.registration-deadlines {
+    border-left: 3px solid #17a2b8;
+}
+
 .submission-card {
     text-align: left;
     box-shadow: none;

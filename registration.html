@@ -1,35 +1,70 @@
 ---
 title: Registration
 layout: page
-slide_id: 6
+slide_id: 7
 published: true
 ---
 
 <div class="row mt-xs-0 mt-sm-0 my-2">
     <div class="col text-muted">
-            <h5>Registration</h5>
-            {% if site.data.registration.about %}
-            <p>
-                {{site.data.registration.about}}
+        {% assign registration = site.data.registration %}
+        <h5 class="text-info mt-1 mb-3">Registration</h5>
+        <p>{{ registration.about | escape }}</p>
+
+        <h6 class="text-info mt-1 mb-3">Registration Charges</h6>
+        <div class="table-responsive">
+            <table class="table table-sm table-bordered">
+                <thead>
+                    <tr>
+                        <th scope="col">Participant Category</th>
+                        <th scope="col">Delegate Fee</th>
+                        <th scope="col">Eligibility Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for fee in registration.fees %}
+                    <tr>
+                        <th scope="row">{{ fee.category | escape }}</th>
+                        <td class="text-nowrap">{{ fee.amount | escape }}</td>
+                        <td>{{ fee.eligibility | escape }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <p>{{ registration.includes | escape }}</p>
+        <div class="registration-deadlines bg-light p-3 mb-3">
+            <p class="mb-2">
+                Registration deadline: <strong class="text-dark">{{ registration.deadline | date: "%B %-d, %Y" }}</strong>
             </p>
-            {% endif %}
-            {% if site.data.registration.url %}
-            <p>
-                <a href="{{site.data.registration.url}}">
-                    {{site.data.registration.url}}
-                </a>
+            <p class="mb-0">
+                Late registration deadline: <strong class="text-dark">{{ registration.late_deadline | date: "%B %-d, %Y" }}</strong><br>
+                Additional late fee: <strong>{{ registration.late_fee | escape }}</strong>
             </p>
-            {% endif %}
-            {% if site.data.registration.description %}
-            <p>
-                {{site.data.registration.description}}
-            </p>
-            {% endif %}
-            <!-- <h5>Visa</h5>
-            <p>
-                If you are an international traveller and need a visa to enter
-                {{site.data.conference.country}}, please contact us after your paper is accepted.
-            </p>
-            {% include contact-us.html %} -->
+        </div>
+        <p><a class="btn btn-info" href="{{ registration.url | escape }}" target="_blank" rel="noopener noreferrer">Register online <i class="fa fa-external-link ml-1" aria-hidden="true"></i></a></p>
+        <p><a href="{{ site.data.conference.brochure_path | escape }}" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-pdf-o mr-1" aria-hidden="true"></i>Download the ISCLS 2027 brochure (PDF)</a></p>
+
+        <h6 class="mt-4">Official Bank Account Details</h6>
+        <div class="table-responsive">
+            <table class="table table-sm table-bordered">
+                <tbody>
+                    {% for detail in registration.bank %}
+                    <tr>
+                        <th scope="row">{{ detail.label | escape }}</th>
+                        <td>{{ detail.value | escape }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <p><strong>Note:</strong> {{ registration.payment_note | escape }}</p>
+
+        <section class="border rounded p-3 my-4" aria-labelledby="accommodation-heading">
+            <h6 id="accommodation-heading" class="text-info mb-3">Accommodation</h6>
+            <p>{{ registration.accommodation.description | escape }}</p>
+            <p class="mb-0">For accommodation-related enquiries, please contact <a href="mailto:{{ registration.accommodation.email | escape }}">{{ registration.accommodation.email | escape }}</a>.</p>
+        </section>
+        <p>See the <a href="./venue.html">venue page</a> for directions to Deccan College, Pune.</p>
     </div>
 </div>

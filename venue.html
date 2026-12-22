@@ -1,11 +1,11 @@
 ---
 title: Venue
 layout: page
-slide_id: 5
+slide_id: 0
 ---
-<br>
 <div class="row mt-xs-0 mt-sm-0 my-2">
     <div class="col text-muted">
+        <h5 class="text-info mt-1 mb-3">Venue</h5>
 
         <p>
             The {{site.data.conference.full_title}} is scheduled on
@@ -19,19 +19,21 @@ slide_id: 5
         <p>
             {{site.data.venue.address}}
         </p>
+        <p><a href="{{ site.data.venue.map_url | escape }}" target="_blank" rel="noopener noreferrer">Open in Google Maps <i class="fa fa-external-link ml-1" aria-hidden="true"></i></a></p>
 
         {% if site.data.venue.map %}
-        <p>
+        <div class="venue-map mb-3">
             {{site.data.venue.map}}
-        </p>
+        </div>
         {% endif %}
 
-        {% if site.data.venue.accommodation %}
-        <h6 class="text-info">Accommodations</h6>
-
-        <p>
-            {{site.data.venue.accommodation.instructions}}
-        </p>
+        {% assign accommodation = site.data.registration.accommodation %}
+        {% if accommodation %}
+        <section class="border rounded p-3 my-4" aria-labelledby="accommodation-heading">
+            <h6 id="accommodation-heading" class="text-info mb-3">Accommodation</h6>
+            <p>{{ accommodation.description | escape }}</p>
+            <p class="mb-0">For accommodation-related enquiries, please contact <a href="mailto:{{ accommodation.email | escape }}">{{ accommodation.email | escape }}</a>.</p>
+        </section>
         {% endif %}
 
         {% if site.data.venue.accommodation.hotels %}
@@ -49,11 +51,18 @@ slide_id: 5
             {{site.data.venue.directions.description}}
         </p>
 
-        <h7 class="text-info">By Roadways</h7>
+        <h6>By Air</h6>
+        <p>{{ site.data.venue.directions.airways | escape }}</p>
+
+        <h6>By Rail</h6>
+        <p>{{ site.data.venue.directions.railways | escape }}</p>
+
+        <h6>By Road</h6>
         <p>
             {{site.data.venue.directions.roadways}}
         </p>
         <!-- <img class="img-fluid" src="{{site.data.venue.direction}}" alt="direction"> -->
         {% endif %}
+        <p><a href="{{ site.data.conference.brochure_path | escape }}" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-pdf-o mr-1" aria-hidden="true"></i>Download the ISCLS 2027 brochure (PDF)</a></p>
     </div>
 </div>
