@@ -1,5 +1,5 @@
 ---
-title: Presented Demos
+title: Accepted Demos
 layout: page
 slide_id: 5
 published: false
@@ -8,12 +8,17 @@ published: false
 
 <div class="row mt-xs-0 mt-sm-0 my-2">
     <div class="col text-muted conference-text text-justify">
-        <h5 class="text-info mt-1 mb-3">Presented Demos</h5>
+        <h5 class="text-info mt-1 mb-3">Accepted Demos</h5>
         {% for demo in site.data.demos %}
         <div class="card submission-card">
             <div class="card-body">
+                {% assign materials_label = demo.materials_label | default: "materials" %}
+                {% assign url_label = demo.url_label | default: "demo" %}
+                {% if demo.materials_url %}
+                <a href="{{ demo.materials_url | escape }}" target="_blank" rel="noopener noreferrer" class="badge {% if materials_label == 'video' %}badge-danger{% else %}badge-info{% endif %} float-right ml-2"><i class="fa {% if materials_label == 'video' %}fa-play-circle{% else %}fa-link{% endif %} mr-1" aria-hidden="true"></i>{{ materials_label | escape }}</a>
+                {% endif %}
                 {% if demo.url %}
-                <a href="{{ demo.url | escape }}" target="_blank" rel="noopener noreferrer" class="badge badge-info float-right ml-2"><i class="fa fa-link mr-1" aria-hidden="true"></i>demo</a>
+                <a href="{{ demo.url | escape }}" target="_blank" rel="noopener noreferrer" class="badge {% if url_label == 'code' %}badge-dark{% else %}badge-info{% endif %} float-right ml-2"><i class="fa {% if url_label == 'code' %}fa-github{% else %}fa-link{% endif %} mr-1" aria-hidden="true"></i>{{ url_label | escape }}</a>
                 {% endif %}
                 <h2 class="submission-title">{{ demo.title | escape }}</h2>
                 {% include author-list.html authors=demo.authors %}
