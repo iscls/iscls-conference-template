@@ -49,6 +49,7 @@ exclude:
   - INSTALL.md
   - TODO.md
   - CREDITS.md
+  - "Demo Status - ISCLS - 2027.xlsx"
   - LICENSE
   - preview/
   - workflows/

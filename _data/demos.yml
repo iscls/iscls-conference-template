@@ -142,3 +142,183 @@
 #   - name: "Pankaj Kumar Sharma"
 #     email: "pankaj.sharma@dcpune.ac.in"
 #     affiliation: "IKS-EDS Centre of Central Sanskrit University, Deccan College Post Graduate and Research Institute, Pune"
+
+- id: 4
+  title: "A Devanāgarī-First Browser for Whitney’s Roots"
+  status: Demo
+  # url: "https://prithvi-diwanji.github.io/whitney-roots/"
+  authors:
+  - name: "Prithvi Diwanji"
+    email: "prithvi.diwanji@gmail.com"
+    affiliation: "Savitribai Phule Pune University"
+- id: 5
+  title: "SRgpt: Demonstration of a Question-Answering System for the Rāgavivekādhyāya of Śārṅgadeva’s Saṅgītaratnākara"
+  status: Demo
+  authors:
+  - name: "Sumithra Veeraraghavan"
+    email: "sumithra2803@gmail.com"
+    affiliation: "Karnataka Sanskrit University"
+  - name: "Haripriya Kidambi"
+    email: ""
+    affiliation: "Karnataka Sanskrit University"
+  - name: "Parvathy TR"
+    email: ""
+    affiliation: "Karnataka Sanskrit University"
+  - name: "Srinivasan E R"
+    email: ""
+    affiliation: "Karnataka Sanskrit University"
+- id: 6
+  title: "Āyurpadaviśleṣikā: A Bilingual Digital Lexicon of Ayurvedic Pharmacology Built from Classical Nighaṇṭus"
+  status: Demo
+  # url: "https://ayurpadaavali.in"
+  authors:
+  - name: "Siva Panuganti"
+    email: "panugantisiva@gmail.com"
+    affiliation: "Amrita Vishwa Vidyapeetham, Amaravati Campus"
+  - name: "Madhavi Godbole"
+    email: ""
+    affiliation: "Amrita Vishwa Vidyapeetham, Amaravati Campus"
+- id: 7
+  title: "KathāParivartan: A Constraint-Guided Framework for Entity-Centric Text Transformation in Sanskrit"
+  status: Demo
+  # url: "https://kathaparivartan-uwdxwpnolyq5dqyfwevetj.streamlit.app/"
+  authors:
+  - name: "Sudhansu Bala Das"
+    email: "baladas.sudhansu@gmail.com"
+    affiliation: "Atal Bihari Vajpayee Indian Institute of Information Technology and Management, Gwalior, India"
+- id: 9
+  title: "Māheśvara-10/6: A Formally Verified Binary Phoneme Representation and Combinational Boolean Sandhi Core for Sanskrit"
+  status: Demo
+  # url: "https://akulasairohit.github.io/mahesvara/"
+  authors:
+  - name: "Sai Rohit Chakrapani Akula"
+    email: "akulasairohit@gmail.com"
+    affiliation: "Ruhrpott Automation Private Limited"
+- id: 10
+  title: "MAHAKOŚA"
+  status: Demo
+  # url: "https://mahakosha.sambhasha.ksu.ac.in/"
+  authors:
+  - name: "Shivani V"
+    email: "shivani.ksu@gmail.com"
+    affiliation: "Karnataka Sanskrit University"
+  - name: "Aruna Vayuvegula"
+    email: ""
+    affiliation: "Karnataka Sanskrit University"
+  - name: "Swati Basapur"
+    email: ""
+    affiliation: "Karnataka Sanskrit University"
+  - name: "Sughosh H V"
+    email: ""
+    affiliation: "Karnataka Sanskrit University"
+  - name: "Aarti Alur"
+    email: ""
+    affiliation: "Karnataka Sanskrit University"
+- id: 11
+  title: "Vedāṅgam - An Integrated Portal for Nighaṇṭu and Nirukta"
+  status: Demo
+  # url: "https://vedangam.vercel.app/grantha"
+  authors:
+  - name: "Sambhāṣā"
+    email: ""
+    affiliation: "Karnataka Sanskrit University / Central Sanskrit University"
+  - name: "Vasanth Shenoy"
+    email: "yaskanirukta@gmail.com"
+    affiliation: "Karnataka Sanskrit University / Central Sanskrit University"
+- id: 12
+  title: "What Counts as a Parallel? Reading Vasubandhu’s Viṃśikā across Sanskrit, Tibetan, and Chinese"
+  status: Demo
+  # url: "https://readingvimsika.win/_reader/login?next=%2F"
+  authors:
+  - name: "Gleb Sharygin"
+    email: "gleb.sharygin@gmail.com"
+    affiliation: "ISPWL"
+- id: 13
+  title: "Harkare-Yantra: A Digital Reconstruction of Gunde Rao Harkare’s Sanskrit Grammar Machine"
+  status: Demo
+  authors:
+  - name: "Bolli Sathyam"
+    email: "bollisathyam@gmail.com"
+    affiliation: "Osmania University"
+- id: 14
+  title: "Piṅgala-Śodhana: Explaining Why a Sanskrit Verse Breaks Its Metre, with a Test on Harkare’s Prabhāvatī-Pradyumnam"
+  status: Demo
+  # url: "https://drsathyambolli.github.io/pingala-shodhana/"
+  authors:
+  - name: "Bolli Sathyam"
+    email: "bollisathyam@gmail.com"
+    affiliation: "Osmania University"
+- id: 15
+  title: "The Heritage Scripture Server: Organised Access to Scriptures, with Games for Readers"
+  status: Demo
+  # url: "https://heritage.iitk.ac.in"
+  authors:
+  - name: "Vijendra Kushwaha"
+    email: "vijendr@iitk.ac.in"
+    affiliation: "Indian Institute of Technology Kanpur"
+  - name: "Arnab Bhattacharya"
+    email: "arnabb@cse.iitk.ac.in"
+    affiliation: "Indian Institute of Technology Kanpur"
+- id: 16
+  title: "Patra Darpaṇa: A Conversational Research Agent for Sanskrit Texts and Scholarship, with Citations"
+  status: Demo
+  # url: "https://patra-darpan.netlify.app/mcp-explorer"
+  authors:
+  - name: "Sundar Chakravarthy"
+    email: "sunder.chakravarty@jainuniversity.ac.in"
+    affiliation: "Jain University"
+  - name: "R S Hariharan"
+    email: "hariharan.rs@jainuniversity.ac.in"
+    affiliation: "Jain University"
+- id: 17
+  title: "TradutorBUDA: A Translation Application that Flags Syncretic Renderings of Buddhist Terms in Tibetan, Sanskrit and Pāli"
+  status: Demo
+  authors:
+  - name: "Tashi Rabten"
+    email: "trabt@uis.edu"
+    affiliation: "University of Illinois Springfield"
+- id: 18
+  title: "Vedic at the Root? A Bayesian Workflow for Indo-Aryan Phylolinguistics"
+  status: Demo
+  # url: "https://colab.research.google.com/drive/1qcxAJK2OFshnSTrrO8PAbB4c9JXD3K9P?usp=sharing"
+  authors:
+  - name: "Piyush Sarangi"
+    email: "piyushsarangi2013@gmail.com"
+    affiliation: "Indian Institute of Technology Kharagpur"
+- id: 19
+  title: "Niruktam: The Digital Platform"
+  status: Demo
+  # url: "https://niruktam.vercel.app/"
+  authors:
+  - name: "Sanjeev Panchal"
+    email: "sanjeev.panchal@dcpune.ac.in"
+    affiliation: "IKS-EDS Centre of Central Sanskrit University, Deccan College Post Graduate and Research Institute, Pune"
+  - name: "Samruddhi Ranade"
+    email: "samruddhi.ranade@dcpune.ac.in"
+    affiliation: "IKS-EDS Centre of Central Sanskrit University, Deccan College Post Graduate and Research Institute, Pune"
+  - name: "Madhavi Bhoite"
+    email: "madhavi.bhoite@dcpune.ac.in"
+    affiliation: "IKS-EDS Centre of Central Sanskrit University, Deccan College Post Graduate and Research Institute, Pune"
+  - name: "Angad PS"
+    email: "angad.ps@dcpune.ac.in"
+    affiliation: "IKS-EDS Centre of Central Sanskrit University, Deccan College Post Graduate and Research Institute, Pune"
+  - name: "Pankaj Kumar Sharma"
+    email: "pankaj.sharma@dcpune.ac.in"
+    affiliation: "IKS-EDS Centre of Central Sanskrit University, Deccan College Post Graduate and Research Institute, Pune"
+- id: 20
+  title: "Traditional Pipeline vs. Frontier Multimodal LLMs for Historical Sanskrit Manuscript OCR"
+  status: Demo
+  # url: "https://github.com/flame-cai/gnn-synthetic-layout-historical/tree/ISCLS"
+  # url_label: code
+  # materials_url: "https://drive.google.com/file/d/1Ny-Fn-xhcycEW8YA_WZg2QGgRVdSn_Pq/view"
+  # materials_label: video
+  authors:
+  - name: "Kartik Chincholikar"
+    email: "kartik.chincholikar@flame.edu.in"
+    affiliation: "FLAME University, India"
+  - name: "Shagun Dwivedi"
+    email: "shagun.dwivedi@flame.edu.in"
+    affiliation: "FLAME University, India"
+  - name: "Kaushik Gopalan"
+    email: "kaushik.gopalan@flame.edu.in"
+    affiliation: "FLAME University, India"
