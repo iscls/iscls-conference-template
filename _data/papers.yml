@@ -159,6 +159,12 @@
   - name: "Dr. Vinay Kumar"
     email: "vinay.kumar@thapar.edu"
     affiliation: "Thapar University"
+  - name: "Dr. Rahul Upadhyay"
+    email: "Rahul.upadhyay@thapar.edu"
+    affiliation: "Thapar University"
+  - name: "Dr. Shruti Krishna Bhat"
+    email: "Shruti.bhat@thapar.edu"
+    affiliation: "Thapar University"
 - id: 32
   title: "Switching the Convention: A Convention-Tagged Model for Measuring Annotation Effects in Sanskrit Segmentation"
   status: Oral
