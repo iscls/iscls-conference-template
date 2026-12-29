@@ -172,7 +172,7 @@ deadlines:
     text: Camera-ready due
     pass_due: True
     strike_through: True
-  - date: 2026-12-29
+  - date: 2027-01-05
     text: Camera-ready due (extended)
     pass_due: False
     strike_through: False
