@@ -59,6 +59,9 @@ published: true
             </table>
         </div>
         <p><strong>Note:</strong> {{ registration.payment_note | escape }}</p>
+        {% if registration.international_payment_note %}
+        <p><strong>International bank transfers:</strong> {{ registration.international_payment_note | escape }}</p>
+        {% endif %}
 
         <section class="border rounded p-3 my-4" aria-labelledby="accommodation-heading">
             <h6 id="accommodation-heading" class="text-info mb-3">Accommodation</h6>
