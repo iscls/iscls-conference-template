@@ -30,18 +30,6 @@ pre_instruction: |
   <b>Note</b>: New demo submissions should be made through the <strong class="text-danger"><a class="text-danger" href="https://forms.gle/NbJ1VJUAPhnAS93A8" target="_blank">Google Form: https://forms.gle/NbJ1VJUAPhnAS93A8</a></strong>.
   </div></div>
 
-extra: |
-  <h6 class="text-info">Compilation</h6>
-
-  Let the fileame of your submision be <code>ABC.tex</code>.
-
-  <pre class="pre-scrollable bg-dark text-light rounded mt-2 p-2">
-  $ xelatex ABC
-  $ bibtex ABC
-  $ bibtex ABC # Remember to run bibtex twice
-  $ xelatex ABC
-  </pre>
-
 sources:
 - name: Sample TeX Source File
   url: ./assets/files/iscls.tex
