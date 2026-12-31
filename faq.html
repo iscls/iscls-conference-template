@@ -20,10 +20,14 @@ published: true
         {% for section in site.data.faq.sections %}
         <section class="mb-4" aria-labelledby="{{ section.title | slugify }}">
             <h2 id="{{ section.title | slugify }}" class="h5 text-info border-bottom pb-2">{{ section.title | escape }}</h2>
+            {% if section.type == 'contact' %}
+            {% include contact-us.html hide_heading=true %}
+            {% else %}
             {% for item in section.questions %}
             <h3 class="h6 font-weight-bold mt-3">{{ item.question | escape }}</h3>
             <div>{{ item.answer | markdownify | replace: '<table>', '<table class="table table-sm table-bordered">' }}</div>
             {% endfor %}
+            {% endif %}
         </section>
         {% endfor %}
     </div>
