@@ -34,6 +34,16 @@ Data Files under `_data` to configure all conference related information.
 
 ## Deployment
 
+### FAQ PDF
+
+The FAQ webpage and optional PDF share their content in `_data/faq.yml`.
+Run `make faq` to generate `_assets/files/iscls2027-faq.pdf` for offline use.
+The PDF is not linked from or included in the published website.
+Generation requires Pandoc, XeLaTeX and
+the Fira Sans font, in addition to the project's bundled Ruby dependencies.
+The generator uses the configured conference title and site URL, and converts
+relative links into absolute links for the PDF.
+
 ### Manual
 
 * Setup Ruby, RVM, Jeykyll, Bundler.

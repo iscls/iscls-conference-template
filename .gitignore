@@ -5,6 +5,7 @@ Gemfile.lock
 
 _scripts/table.tex
 _scripts/schedule.pdf
+_assets/files/*-faq.pdf
 *.log
 *.aux
 *.bbl

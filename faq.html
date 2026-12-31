@@ -1,0 +1,30 @@
+---
+title: FAQ
+layout: page
+slide_id: 0
+published: true
+---
+
+<div class="row mt-xs-0 mt-sm-0 my-2">
+    <div class="col text-muted">
+        <h5 class="text-info mt-1 mb-3">Frequently Asked Questions</h5>
+        <p>{{ site.data.conference.short_title | escape }} &middot; Information as of {{ site.data.faq.updated | date: "%B %-d, %Y" }}</p>
+        <nav aria-label="FAQ topics" class="border rounded bg-light p-3 mb-4">
+            <h2 class="h6 mb-2">Topics</h2>
+            <ul class="mb-0">
+            {% for section in site.data.faq.sections %}
+                <li><a href="#{{ section.title | slugify }}">{{ section.nav_title | default: section.title | escape }}</a></li>
+            {% endfor %}
+            </ul>
+        </nav>
+        {% for section in site.data.faq.sections %}
+        <section class="mb-4" aria-labelledby="{{ section.title | slugify }}">
+            <h2 id="{{ section.title | slugify }}" class="h5 text-info border-bottom pb-2">{{ section.title | escape }}</h2>
+            {% for item in section.questions %}
+            <h3 class="h6 font-weight-bold mt-3">{{ item.question | escape }}</h3>
+            <div>{{ item.answer | markdownify | replace: '<table>', '<table class="table table-sm table-bordered">' }}</div>
+            {% endfor %}
+        </section>
+        {% endfor %}
+    </div>
+</div>
