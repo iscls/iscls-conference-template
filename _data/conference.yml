@@ -138,6 +138,10 @@ navbar:
     label: Venue
     path: /venue.html
     visible: True
+  - id: 8
+    label: FAQ
+    path: /faq.html
+    visible: True
 deadline_timezone: AoE
 deadlines:
   - date: 2026-10-20

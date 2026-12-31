@@ -15,19 +15,22 @@ deadline: 2027-01-08
 late_deadline: 2027-01-10
 late_fee: ₹500
 bank:
-  - label: Account Name / Beneficiary
+  - label: Account Holder / Beneficiary Name
     value: Deccan College Conference
   - label: Account Number
     value: "5790659704"
   - label: Bank Name
     value: Central Bank of India
-  - label: IFSC code
+  - label: IFSC Code
     value: CBIN0280664
-  - label: Branch
+  - label: SWIFT Code
+    value: CBININBBXXX
+  - label: Branch Name and Address
     value: Yerwada Branch, Pune, Maharashtra
   - label: Account Type
     value: Savings Account
 payment_note: Please keep a screenshot or receipt of your payment transaction and upload it in the registration form.
+international_payment_note: All international bank transfer, intermediary bank, and currency conversion charges shall be borne by the participant. Therefore, foreign participants are requested to select the OUR (sender bears all charges) option when initiating the international bank transfer.
 accommodation:
   description: Accommodation is not included in the registration fee, and participants are required to make their own arrangements. Limited non-AC shared accommodation on the Deccan College campus may be provided at ₹800 per person per day, subject to availability. Allotment will be made on a first-come, first-served basis.
   email: guest@dcpune.ac.in

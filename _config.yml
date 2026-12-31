@@ -50,6 +50,8 @@ exclude:
   - TODO.md
   - CREDITS.md
   - "Demo Status - ISCLS - 2027.xlsx"
+  - "ISCLS 2027-FAQ.docx"
+  - "ISCLS 2027-FAQ.pdf"
   - LICENSE
   - preview/
   - workflows/

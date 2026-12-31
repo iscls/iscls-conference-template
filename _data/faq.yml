@@ -1,0 +1,76 @@
+updated: 2026-12-31
+pdf_output: _assets/files/iscls2027-faq.pdf
+sections:
+  - title: Papers, Posters, and Demonstrations
+    nav_title: Submissions
+    questions:
+      - question: Are paper and demonstration submissions still being accepted?
+        answer: No. Paper submissions closed on 30 October 2026, and demonstration submissions closed on 30 November 2026.
+      - question: Where can I find the list of accepted papers, posters, and demonstrations?
+        answer: The lists of accepted [papers](./papers.html), [posters](./posters.html), and [demonstrations](./demos.html) are available on their respective pages.
+      - question: What is the deadline for camera-ready submissions?
+        answer: Camera-ready submissions are due by 5 January 2027 (Anywhere on Earth).
+      - question: Which formatting requirements apply to submissions?
+        answer: Authors must use the [ISCLS submission template](./assets/files/iscls-template.zip), which is also available on [Overleaf](https://www.overleaf.com/latex/templates/submission-template-and-instructions-for-the-iscls/dmhhdjnxqftd). Submissions must be written in English and submitted in PDF format using a 10-point font. The page limits are 20 pages for papers and 2 pages for demonstrations.
+      - question: Is author registration mandatory?
+        answer: Yes. **At least one author of each accepted submission** (paper, poster, or demonstration) must register.
+  - title: Presentation Format
+    questions:
+      - question: How much time is allotted for a paper presentation?
+        answer: The tentative allocation is **20 minutes for the presentation**, followed by **5 minutes for questions and answers**.
+      - question: How should a demonstration presentation be prepared?
+        answer: Demonstrators should prepare a **five-minute recorded video** of their demonstration.
+      - question: What are the poster dimensions and content requirements?
+        answer: The allotted display area is **A0 (84.1 × 118.9 cm)**. A single A0 poster or smaller sheets may be used, provided they fit within this area. Posters should include the title, author names, affiliations, and the corresponding author’s email address. Please refer to the [poster guidelines](./guidelines.html) for font sizes and further preparation instructions.
+      - question: Must a presenter be available during the poster session?
+        answer: Yes. The designated presenter, who may be an author or coauthor, must be present at the assigned poster space during the scheduled session to discuss the work with participants.
+  - title: Registration and Fees
+    nav_title: Registration
+    questions:
+      - question: Must attending coauthors register separately?
+        answer: Yes. **Every attendee must register individually**, including each attending coauthor, and pay the applicable participant fee. One author’s registration does not cover other attending coauthors.
+      - question: What is the registration procedure?
+        answer: Participants should pay the registration fee by bank transfer using the account details on the [registration page](./registration.html). They should then complete the [registration form](https://forms.gle/zhp1FYUyKK7myUec9) and upload a payment receipt or transaction screenshot.
+      - question: What are the applicable registration fees?
+        answer: |
+          <div class="table-responsive" markdown="1">
+
+          | Category | Fee |
+          | --- | --- |
+          | Regular participant (Indian delegates, academicians and researchers) | ₹2,500 |
+          | Student (with valid institutional ID) | ₹1,500 |
+          | Foreign delegate (non-SAARC) | US $100 |
+
+          </div>
+
+          The fee includes lunch and mid-session tea.
+      - question: What are the registration deadlines?
+        answer: The regular registration deadline is 8 January 2027. Late registration will be accepted until 10 January 2027, subject to an additional fee of ₹500.
+      - question: Who is responsible for international bank transfer charges?
+        answer: All international bank transfer, intermediary bank, and currency conversion charges shall be borne by the participant. Foreign participants are requested to select the **OUR (sender bears all charges)** option when initiating the international bank transfer. See the [registration page](./registration.html) for bank details, including the SWIFT code.
+  - title: Accommodation and Travel
+    nav_title: Accommodation and Travel
+    questions:
+      - question: Is accommodation included in the registration fee?
+        answer: Accommodation is not included in the registration fee. Participants are responsible for making their own arrangements. Limited non-AC shared accommodation on campus may be available at ₹800 per person per day, subject to availability and allocated on a first-come, first-served basis. For accommodation enquiries, please contact [guest@dcpune.ac.in](mailto:guest@dcpune.ac.in).
+      - question: How can participants reach the conference venue?
+        answer: |
+          - **By air:** Pune International Airport (PNQ), then taxi or auto-rickshaw.
+          - **By rail:** Pune Junction, then taxi, auto-rickshaw or bus.
+          - **By road:** Pune is approximately 150 km from Mumbai via the Mumbai–Pune Expressway.
+
+          A location map and further travel information are available on the [venue page](./venue.html).
+  - title: Visa
+    questions:
+      - question: How can international participants request a visa invitation letter?
+        answer: International participants who need an invitation letter for an Indian visa should email [iscls@outlook.com](mailto:iscls@outlook.com) as early as possible. The request should include the participant’s name as stated in the passport, nationality, passport number, affiliation, paper or demonstration title (if applicable), and registration details.
+      - question: What visa requirements apply to international participants?
+        answer: International participants should confirm the applicable visa requirements with the Indian mission in their country. A conference visa typically requires the organisers’ invitation letter, a letter of introduction from your institution and, where applicable, a clearance from the competent authority in India. An invitation letter does not guarantee a visa. See the [conference visa information](https://www.indembassyuae.gov.in/pdf/14.%20Conference%20Visa.pdf).
+  - title: Virtual Presentation
+    questions:
+      - question: Is virtual presentation permitted?
+        answer: Virtual presentation is not recommended. Requests may be considered by the organisers in exceptional circumstances. Participants wishing to request virtual presentation should contact [iscls@outlook.com](mailto:iscls@outlook.com).
+  - title: Contact
+    questions:
+      - question: Whom should participants contact for further enquiries?
+        answer: For further enquiries, please contact [iscls@outlook.com](mailto:iscls@outlook.com). Additional information is available on the [conference website](https://iscls.github.io).
