@@ -21,7 +21,7 @@ sections:
       - question: How should a demonstration presentation be prepared?
         answer: Demonstrators should prepare a **five-minute recorded video** of their demonstration.
       - question: What are the poster dimensions and content requirements?
-        answer: The allotted display area is **A0 (84.1 × 118.9 cm)**. A single A0 poster or smaller sheets may be used, provided they fit within this area. Posters should include the title, author names, affiliations, and the corresponding author’s email address. Please refer to the [poster guidelines](./guidelines.html) for font sizes and further preparation instructions.
+        answer: Posters must use **portrait orientation**. The allotted display area is **A0 (84.1 cm wide × 118.9 cm high)**. A single A0 poster or smaller sheets may be used, provided they fit within this portrait display area. Posters should include the title, author names, affiliations, and the corresponding author’s email address. Please refer to the [poster guidelines](./guidelines.html) for font sizes and further preparation instructions.
       - question: Must a presenter be available during the poster session?
         answer: Yes. The designated presenter, who may be an author or coauthor, must be present at the assigned poster space during the scheduled session to discuss the work with participants.
   - title: Registration and Fees
@@ -71,6 +71,7 @@ sections:
       - question: Is virtual presentation permitted?
         answer: Virtual presentation is not recommended. Requests may be considered by the organisers in exceptional circumstances. Participants wishing to request virtual presentation should contact [iscls@outlook.com](mailto:iscls@outlook.com).
   - title: Contact
+    type: contact
     questions:
       - question: Whom should participants contact for further enquiries?
         answer: For further enquiries, please contact [iscls@outlook.com](mailto:iscls@outlook.com). Additional information is available on the [conference website](https://iscls.github.io).
